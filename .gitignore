@@ -1,0 +1,5 @@
+.agents/
+.codex/
+*.log
+pilates-*-check*.png
+pilates-*-contact-sheet.jpg

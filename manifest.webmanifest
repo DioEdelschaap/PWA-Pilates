@@ -1,0 +1,19 @@
+{
+  "name": "Pilates Thuis",
+  "short_name": "Pilates",
+  "description": "Tien rustige Pilates oefeningen voor thuis op je matje.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6faf7",
+  "theme_color": "#0b2f5b",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

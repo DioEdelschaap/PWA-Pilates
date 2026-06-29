@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b2f5b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Pilates">
+    <meta name="description" content="Tien rustige Pilates oefeningen voor thuis op je matje.">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/icon-512.png">
+    <link rel="icon" href="assets/icon-512.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Pilates Thuis</title>
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Pilates thuis</p>
+          <h1 id="exercise-title">The Hundred</h1>
+        </div>
+        <div class="counter" aria-label="Oefening voortgang">
+          <span id="exercise-number">1</span><span>/10</span>
+        </div>
+      </header>
+
+      <section class="exercise-view" id="exercise-view" tabindex="0">
+        <div class="image-stage" id="exercise-image" aria-hidden="true"></div>
+
+        <div class="content-panel">
+          <p class="subtitle" id="exercise-subtitle"></p>
+          <ol class="steps" id="exercise-steps"></ol>
+          <p class="tip" id="exercise-tip"></p>
+        </div>
+      </section>
+
+      <nav class="controls" aria-label="Bladeren door oefeningen">
+        <button class="nav-button" id="previous" type="button" aria-label="Vorige oefening">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"></path>
+          </svg>
+        </button>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <button class="nav-button" id="next" type="button" aria-label="Volgende oefening">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </nav>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
