@@ -1,4 +1,4 @@
-const CACHE_NAME = "pilates-thuis-v2";
+const CACHE_NAME = "pilates-thuis-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
